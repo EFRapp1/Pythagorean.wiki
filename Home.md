@@ -1,0 +1,2 @@
+Welcome to the Pythagorean wiki!
+This program finds Pythagorean Triples for side lengths of 1 to 100 in the most efficient way possible and outputs the results to the screen.  A Pythagorean triple consists of three positive integers a, b, and c, such that a2 + b2 = c2. Such a triple is commonly written (a, b, c), and a well-known example is (3, 4, 5). If (a, b, c) is a Pythagorean triple, then so is (ka, kb, kc) for any positive integer k. A right triangle whose sides form a Pythagorean triple is called a Pythagorean triangle.
